@@ -2,6 +2,8 @@
 
 根据 [https://mxmhi2mr4q4h6.kimi.site/](https://mxmhi2mr4q4h6.kimi.site/) 解密出来的最终网站，无需搞那个无语的验证码。
 
+**完整版体验：** https://huangharen.github.io/FukJIHE_/
+
 ## 添加的特性
 
 - **免验证码**：绕开兑换码门禁，直接进入全部模型与卷例题目
@@ -14,8 +16,8 @@
 
 ## 使用
 
-直接用浏览器打开 `index.html`。
+直接用浏览器打开 `index.html`，或访问上面的在线地址。
 
 ## 说明
 
-仅供学习与技术研究使用。
+仅供学习与技术研究使用。也就是个 Kimi 写的东西，这些 XXX 平台真是疯了，吹成神了。
